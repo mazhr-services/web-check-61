@@ -1,0 +1,3 @@
+META leg=2 n=1 total=3 ip=172.190.119.147 start=16:31:52Z
+RES {"i": 2, "s": "NO", "e": "b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'", "d": 0.17}
+DONE leg=2 n=1 el=0.2 at=16:31:52Z
