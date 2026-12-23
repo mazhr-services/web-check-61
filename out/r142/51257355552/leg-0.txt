@@ -1,0 +1,12 @@
+META leg=0 n=10 total=10 ip=130.131.100.114 start=05:33:58Z
+RES {"i": 0, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"teamomini\u00c3\u00b1a15J\"', 10, 12, 'ordinal not in range(128)')", "d": 2.92}
+RES {"i": 1, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"l\u00c3\u00bctfiye8\"', 2, 4, 'ordinal not in range(128)')", "d": 2.68}
+RES {"i": 2, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"l\u00c3\u00bcmmel18\"', 2, 4, 'ordinal not in range(128)')", "d": 3.46}
+RES {"i": 3, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"l\u00c3\u00bcl\u00c3\u00bc558\"', 2, 4, 'ordinal not in range(128)')", "d": 2.58}
+RES {"i": 4, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"tkMUCHOeli1+\u00c3\u00a7J\"', 13, 15, 'ordinal not in range(128)')", "d": 3.16}
+RES {"i": 5, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"l\u00c3\u00b6wenin8\"', 2, 4, 'ordinal not in range(128)')", "d": 3.21}
+RES {"i": 6, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"term\u00c3\u00a9szetesenJ\"', 5, 7, 'ordinal not in range(128)')", "d": 2.2}
+RES {"i": 7, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"l\u00c3\u00b6schen8\"', 2, 4, 'ordinal not in range(128)')", "d": 3.02}
+RES {"i": 8, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"l\u00c3\u00b6lchen8\"', 2, 4, 'ordinal not in range(128)')", "d": 2.83}
+RES {"i": 9, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"teEXTRA\u00c3\\x91OmuxoJ\"', 8, 10, 'ordinal not in range(128)')", "d": 2.44}
+DONE leg=0 n=10 el=28.7 at=05:34:27Z
